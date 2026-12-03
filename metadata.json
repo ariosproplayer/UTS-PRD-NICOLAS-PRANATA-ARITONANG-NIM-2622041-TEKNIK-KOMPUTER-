@@ -1,0 +1,6 @@
+{
+  "name": "Storm X Nexus",
+  "description": "Smart Coastal Defense and Renewable Energy Command Center integrating Wave Energy Converters, Solar Arrays, Battery Storage, Power Grid SCADA, and AI Energy Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
